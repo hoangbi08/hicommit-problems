@@ -1,6 +1,4 @@
-#include <cmath>
-#include <iostream>
-
+#include <stdi.h>
 int main() {
     double d;
     if (!(std::cin >> d)) {
