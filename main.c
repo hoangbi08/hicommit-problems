@@ -1,11 +1,17 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+  w, h = map(float, input().split())
+bmi = w / ((h / 100.0) ** 2)
 
-    return 0;
+if bmi < 18.5:
+    print("UNDERWEIGHT")
+elif bmi < 25:
+    print("NORMAL")
+elif bmi < 30:
+    print("OVERWEIGHT")
+else:
+    print("OBESE")
+
+  return 0;
 }
