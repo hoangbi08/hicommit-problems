@@ -11,7 +11,7 @@ int main() {
   dongia5=2834;
   dongia6=2927;
   if (kmh=50) {
-    tongtien=kmg*dongia1;
+    tongtien=kmh*dongia1;
   } else if (kmh <=100) {
     tongtien=50*dongia1+(kmh-50)*dongia2;
   } else if (kmh <=200) {
@@ -25,10 +25,5 @@ int main() {
     
   }
   prinf("tongtien la : %fdong",tongtien);
-  }
-  } 
-  }
-  }
-  }
   return 0;
 }
