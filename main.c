@@ -1,9 +1,5 @@
 #include <stdio.h>
 int main() {
-    double d;
-    if (!(std::cin >> d)) {
-        return 0;
-    }
 
     double tien = 0.0;
 
