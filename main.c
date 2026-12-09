@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  float kmh,dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien;
+  int kmh,dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien;
   printf("nhap so kmh:");
   scanf("%f,&kmh");
   dongia1=1678;
