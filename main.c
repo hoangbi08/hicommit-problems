@@ -1,7 +1,7 @@
 #include <stdio.h>
   int main()
 
-int Kwh , tongtien;
+  int Kwh , tongtien;
   scanf("%d",&Kwh);
 
     if (Kwh <=50) {
