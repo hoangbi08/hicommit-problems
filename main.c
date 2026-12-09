@@ -1,8 +1,11 @@
-#include <stdio.h>
+#include <cmath>
+#include <iostream>
 
 int main() {
     double d;
-    if (!(cin >> d)) return 0;
+    if (!(std::cin >> d)) {
+        return 0;
+    }
 
     double tien = 0.0;
 
@@ -14,10 +17,7 @@ int main() {
         tien = 15000.0 + 4.0 * 13000.0 + (d - 5.0) * 11000.0;
     }
 
-    cout << (long long)tien << "\n";
+    std::cout << std::llround(tien) << "\n";
 
     return 0;
-}
-
-  return 0;
 }
