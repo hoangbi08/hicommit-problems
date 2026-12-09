@@ -1,10 +1,13 @@
+#include <stdio.h>
+  int main()
+
 int Kwh , tongtien;
   scanf("%d",&Kwh);
 
     if (Kwh <=50) {
       tongtien = Kwh * 1678;
     }else if (Kwh <=100){
-      tongtien = 50 * 1678 + 50 * 1734 ;
+      tongtien = 50 * 1678 + (Kwh-50) * 1734 ;
     }else if (Kwh <=200){
       tongtien = 50 * 1678 + 50 * 1734 + (Kwh-100) * 2014 ;
     }else if (Kwh <=300){
