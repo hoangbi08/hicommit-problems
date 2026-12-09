@@ -1,7 +1,5 @@
 #include <stdio.h>
 
-using namespace std;
-
 int main() {
     double w, h;
     if (!(cin >> w >> h)) return 0;
