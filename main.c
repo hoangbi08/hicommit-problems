@@ -13,7 +13,7 @@ int main() {
         printf("NORMAL\n");
     } else if (25 <=bmi < 30) {
         printf("OVERWEIGHT\n");
-    } else (bmi => 30) {
+    } else {
         printf("OBESE\n");
     }
     return 0;
