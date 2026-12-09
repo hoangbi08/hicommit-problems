@@ -24,6 +24,6 @@ int main() {
      tongtien=50*dongia1+(kmh-50)*dongia2+(kmh - 100)*dongia3+(kmh - 200)*dongia4+(kmh-300)*dongia5+(kmh-400)*dongia6;
     
   }
-  prinf("tongtien la : %fdong",tongtien);
+  printf("tongtien la : %fdong",tongtien);
   return 0;
 }
