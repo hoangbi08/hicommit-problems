@@ -1,4 +1,4 @@
-#include <stdi.h>
+#include <stdio.h>
 int main() {
     double d;
     if (!(std::cin >> d)) {
