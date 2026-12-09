@@ -14,8 +14,5 @@ int main() {
     } else {
         tien = 15000.0 + 4.0 * 13000.0 + (d - 5.0) * 11000.0;
     }
-
-    std::cout << std::llround(tien) << "\n";
-
     return 0;
 }
