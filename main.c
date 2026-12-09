@@ -20,7 +20,7 @@ int main() {
     tongtien=50*dongia1+(kmh-50)*dongia2+(kmh - 100)*dongia3+(kmh - 200)*dongia4;
   } else if (kmh <=400) {
     tongtien=50*dongia1+(kmh-50)*dongia2+(kmh - 100)*dongia3+(kmh - 200)*dongia4+(kmh-300)*dongia5;
-  } else if {
+  } else {
      tongtien=50*dongia1+(kmh-50)*dongia2+(kmh - 100)*dongia3+(kmh - 200)*dongia4+(kmh-300)*dongia5+(kmh-400)*dongia6;
     
   }
