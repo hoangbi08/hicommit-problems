@@ -1,17 +1,22 @@
-#include <stdio.h>
+#include <iostream>
+
+using namespace std;
 
 int main() {
-  w, h = map(float, input().split())
-bmi = w / ((h / 100.0) ** 2)
+    double w, h;
+    if (!(cin >> w >> h)) return 0;
 
-if bmi < 18.5:
-    print("UNDERWEIGHT")
-elif bmi < 25:
-    print("NORMAL")
-elif bmi < 30:
-    print("OVERWEIGHT")
-else:
-    print("OBESE")
+    double bmi = w / ((h / 100.0) * (h / 100.0));
 
-  return 0;
+    if (bmi < 18.5) {
+        cout << "UNDERWEIGHT\n";
+    } else if (bmi < 25.0) {
+        cout << "NORMAL\n";
+    } else if (bmi < 30.0) {
+        cout << "OVERWEIGHT\n";
+    } else {
+        cout << "OBESE\n";
+    }
+
+    return 0;
 }
