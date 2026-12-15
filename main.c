@@ -5,17 +5,17 @@ int main() {
   scanf("%f", &dtb);
   if (9.0 <= dtb) {
     printf("A");
-  } else if ( 8.0 <= dtb <= 8.9) {
+  } else if ( 8.0 <= dtb) {
     printf("B+");
-  } else if ( 7.0 <= dtb <= 7.9 ) {
+  } else if ( 7.0 <= dtb ) {
     printf("B");
-  } else if ( 6.5 <= dtb <= 6.9) {
+  } else if ( 6.5 <= dtb) {
     printf("C+");
-  } else if ( 5.5 <= dtb <= 6.4) {
-    printf("c");
-  } else if (5.0 <= dtb <= 5.4) {
+  } else if ( 5.5 <= dtb) {
+    printf("C");
+  } else if (5.0 <= dtb) {
     printf("D+");
-  } else if (4.0 <= dtb <= 4.9) {
+  } else if (4.0 <= dtb) {
     printf("D");
   } else {
     printf("F");  
