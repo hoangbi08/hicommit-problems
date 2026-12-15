@@ -3,21 +3,26 @@
 int main() {
     double gpa, min;
     int abs;
-    
-    gpa >> min >> abs;
+
+    scanf("%lf %lf %d", &gpa, &min, &abs);
 
     if (abs > 3) {
-        cout ("FAIL_ATTENDANCE");
-    } else if { (min < 4.0) 
-        cout ("FAIL_SUBJECT");
-    } else if { (gpa >= 8.0 && min >= 7.0) 
-        cout ("EXCELLENT");
-    } else if {(gpa >= 6.5 && min >= 5.0)
-        cout ("GOOD");
-    } else if { (gpa >= 5.0 && min >= 4.0)
-        cout ("PASS");
-    } else {
-        cout ("FAIL");
+        printf("FAIL_ATTENDANCE\n");
+    }
+    else if (min < 4.0) {
+        printf("FAIL_SUBJECT\n");
+    }
+    else if (gpa >= 8.0 && min >= 7.0) {
+        printf("EXCELLENT\n");
+    }
+    else if (gpa >= 6.5 && min >= 5.0) {
+        printf("GOOD\n");
+    }
+    else if (gpa >= 5.0 && min >= 4.0) {
+        printf("PASS\n");
+    }
+    else {
+        printf("FAIL\n");
     }
 
     return 0;
