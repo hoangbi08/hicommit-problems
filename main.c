@@ -1,5 +1,5 @@
 #include <stdio.h>
-#int main() {
+int main() {
   double gpa,min;
   int abs;
   scanf("%lf %lf %ld", &gpa,&min,&abs);
