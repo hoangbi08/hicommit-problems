@@ -1,10 +1,11 @@
 #include <stdio.h>
 
 int main() {
-  int p,i;
-  for (i=1;p=1;i<=p;i++); {
-  p=p+i;
+  int i,s=0;
+  scanf("%d", &i);
+  for (i=1;i<=n;i++) {
+    s += i;
   }
-  printf("%d",p);
+  printf("%d",s);
   return 0;
 }
