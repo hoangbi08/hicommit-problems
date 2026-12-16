@@ -5,7 +5,7 @@ int main() {
   scanf("%d",&n);
   n== 1; {
     if (n<2) {
-     pritf("NO");
+     printf("NO");
       return 0;
     }
     for (int i =2 ;i * i <= n;i++) {
