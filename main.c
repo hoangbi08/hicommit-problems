@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main() {
-  int i,n,tong=0;
-  scanf("%d",&i);
-  scanf("%d",&n);
-  for (i=0;i<=n;i++) {
-    tong = tong + i;
-    n = n / 10;
-  } 
-  printf("%d",tong);
+  int n;
+  if (scanf ("%d",&n)!=1);
+  int s = 0;
+  while (n>0) {
+   s += n % 10;
+    n /n 10;
+  }
+  printf("%d",s,n);
   return 0;
 }
