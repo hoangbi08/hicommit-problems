@@ -14,7 +14,7 @@ int main() {
         return 0;
       }
     }
-    printf("YES")
+    printf("YES");
   }
-  return 0;
+  return 0
 }
