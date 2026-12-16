@@ -9,5 +9,5 @@ int main() {
     b = r;
   }
   printf("%d",a);
-  return 0
+  return 0;
 }
