@@ -1,11 +1,10 @@
 #include <stdio.h>
 
 int main() {
-  int n,i;
-  int dem_chu_so = 0;
-  for (i=1;i<=n;i++); {
-    dem_chu_so = dem_chu_so + i;
+  int p,i;
+  for (i=1;p=1;i<=p;i++); {
+  p=p+i;
   }
-  printf("%d",dem_chu_so);
+  printf("%d",p);
   return 0;
 }
