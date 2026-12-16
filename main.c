@@ -11,11 +11,11 @@ int main() {
     if (x>0) {
       d++;
     } else if (x<0) {
-      a++:
+      a++;
     } else {
       k++;
     }
   }
-  printf("%d %d %d\n",d,a,k)
+  printf("%d %d %d\n",d,a,k);
   return 0;
 }
